@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Restaurant App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY"></script>
+
+</head>
+
+<body>
+
+<header>
+  <h1>🍽️ My Restaurant</h1>
+  <p>Delicious food delivered to you</p>
+</header>
+
+<section class="login-section">
+  <h2>Login</h2>
+
+  <!-- Google & Facebook Login -->
+  <button class="login google" onclick="googleLogin()">Login with Google</button>
+  <button class="login facebook" onclick="facebookLogin()">Login with Facebook</button>
+
+  <!-- Normal Username Password Login -->
+  <h3>Login with Credentials</h3>
+
+  <input type="text" id="username" placeholder="Enter Username">
+  <input type="password" id="password" placeholder="Enter Password">
+  <button class="login credentials" onclick="loginWithCredentials()">Login</button>
+
+  <p id="loginStatus">Not Logged In</p>
+</section>
+
+
+<section class="menu-section">
+  <h2>Menu</h2>
+  <div id="menu" class="menu-grid">
+  </div>
+</section>
+
+<section class="cart-section">
+  <h2>Your Cart 🛒</h2>
+  <ul id="cartList"></ul>
+  <h3>Total: ₹<span id="totalPrice">0</span></h3>
+
+  <button onclick="placeOrder()">Place Order</button>
+</section>
+
+<section class="status">
+  <h2>Order Status 🚚</h2>
+  <p id="orderStatus">No order placed yet</p>
+  <button onclick="checkStatus()">Check Delivery Status</button>
+</section>
+<section class="map-section">
+  <h2>Delivery Tracking 🗺️</h2>
+  <button onclick="trackOrder()">Start Tracking</button>
+
+  <div id="map" style="width:80%;height:400px;margin:auto;border-radius:10px;
+  box-shadow:0px 2px 6px rgba(0,0,0,0.3);margin-top:10px;"></div>
+</section>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
